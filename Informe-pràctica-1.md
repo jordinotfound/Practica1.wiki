@@ -1,0 +1,1 @@
+En aquesta pràctica hem apres com funciona Github, ens hem registrat i hem interaccionat amb la seva interface. Una vegada creat hem hagut de crear 5 issues determinats en diferents labels. Per últim hem hagut de crear una pàgina de wiki.
