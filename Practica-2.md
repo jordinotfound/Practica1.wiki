@@ -1,0 +1,1 @@
+He seguit la pagina de Github per fer un personal token, a través de la pàgina de setting i me l'he guardat al correu. Després he seguit el pdf i he fet els canvis necessaris per assolir els objectius. Les dificultats que he trobat ha sigut el temps d'espera i les direccions dels links.
